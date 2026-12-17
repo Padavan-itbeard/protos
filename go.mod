@@ -1,4 +1,4 @@
-module github/protos
+module github.com/Padavan-itbeard/protos
 
 go 1.27.4
 
